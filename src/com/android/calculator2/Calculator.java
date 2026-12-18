@@ -1067,7 +1067,10 @@ public class Calculator extends AppCompatActivity
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
         int itemId = item.getItemId();
-        if (itemId == R.id.menu_history) {
+        if (itemId == R.id.menu_researcher) {
+            ResearcherDialog.show(this);
+            return true;
+        } else if (itemId == R.id.menu_history) {
             mMainCalculator.transitionToEnd();
             return true;
         } else if (itemId == R.id.menu_leading) {

@@ -9,3 +9,4 @@ local.properties
 *.swp
 *.swo
 *.iml
+rust_core/target/

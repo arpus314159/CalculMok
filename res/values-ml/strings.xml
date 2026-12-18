@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="app_name">കാൽക്കുലേറ്റർ</string>
+    <string name="app_name">CalculMok</string>
     <string name="dec_point">.</string>
     <string name="mode_deg">ഡിഗ്രി</string>
     <string name="mode_rad">rad</string>
